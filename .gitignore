@@ -1,0 +1,8 @@
+@"
+.venv/
+__pycache__/
+*.pyc
+*.tmp
+fim_baseline.json
+test_baseline.json
+"@ | Out-File -FilePath .gitignore -Encoding utf8
